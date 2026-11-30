@@ -59,7 +59,7 @@ videoAdView.load(adContent: adContent) { adView, event in
 
 | Property | Type | Default | Description |
 |---|---|---|---|
-| `shouldPreventDefaultClickAction` | `Bool` | `false` | When `true`, suppresses the automatic `UIApplication.open(_:)` call on ad click. Use this when you want to handle navigation yourself inside the `.clicked(url:)` event. |
+| `shouldPreventDefaultClickAction` | `Bool` | `false` | When `true`, suppresses the automatic `UIApplication.open(_:)` call on ad click. Use this when you want to handle navigation yourself inside the `.clicked(url:)` event. The [Click URL Policy](../ClickURLPolicy.md) applies only when this is `false`. |
 | `disableBorderAdjustment` | `Bool` | `false` | When `true`, disables safe-area border adjustments applied to the inner web view. |
 | `enableSystemFontScaling` | `Bool` | `false` | When `true`, allows the system text-size setting (Dynamic Type) to scale content inside the ad web view. |
 
@@ -149,7 +149,7 @@ The event handler receives one of the following cases:
 
 ## Click Handling
 
-By default, tapping the ad opens the click-through URL in Safari via `UIApplication.open`. To suppress this and handle navigation yourself:
+By default, tapping the ad opens the click-through URL in Safari via `UIApplication.open`, after the SDK checks it against the [Click URL Policy](../ClickURLPolicy.md) (SDK 2.2.0 and later). A URL that fails the check is not opened. To suppress this and handle navigation yourself:
 
 ```swift
 videoAdView.shouldPreventDefaultClickAction = true
@@ -160,6 +160,8 @@ videoAdView.load(adContent: adContent) { adView, event in
     }
 }
 ```
+
+If you open the URL yourself, check it first with `URLPolicy.isAllowedToOpen(_:)`. See [Checking URLs in your own click handling](../ClickURLPolicy.md#checking-urls-in-your-own-click-handling).
 
 ---
 

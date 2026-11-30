@@ -22,6 +22,7 @@ For the implementation on SDK version __1.x__ which is built in Objective-C, ple
 - [InterstitialAd](./interstitial/InterstitialAd_Manual.md)
 - [Measurement & OM Support](./measurement/Measurement_Manual.md)
 - [Mediation (AdMob)](./mediation/Mediation_Manual.md)
+- [Click URL Policy](./ClickURLPolicy.md)
 
 ---
 
