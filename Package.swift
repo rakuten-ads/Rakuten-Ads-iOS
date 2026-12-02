@@ -42,13 +42,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "RUNACore",
-            url: "https://storage.googleapis.com/rssp-dev-cdn/sdk/ios/prod/RUNACore/RUNACore_iOS_2.1.1.xcframework.zip",
-			checksum : "9f5cb9971cae35b6321d6b8ba45e50aa616be2cace337f64bdb4be0a23af7988"
+            url: "https://storage.googleapis.com/rssp-dev-cdn/sdk/ios/prod/RUNACore/RUNACore_iOS_2.2.0.xcframework.zip",
+			checksum : "5c7a1bd068f989d5ece83b065754c3ab3d4e53d7d6c34d03949e37f1b64c3de8"
         ),
         .binaryTarget(
             name: "RUNABanner",
-            url: "https://storage.googleapis.com/rssp-dev-cdn/sdk/ios/prod/RUNABanner/RUNABanner_iOS_2.1.1.xcframework.zip",
-			checksum : "045495c903d0518a6f74a0a5eb6da62417a15d0e66a0a522dcec70c3431d79af"
+            url: "https://storage.googleapis.com/rssp-dev-cdn/sdk/ios/prod/RUNABanner/RUNABanner_iOS_2.2.0.xcframework.zip",
+			checksum : "782a970d84ef8265088ab966287814c245c0f205068d4a6d8d5af332ee2e5ded"
         ),
         .binaryTarget(
             name: "RUNAOMAdapter",
@@ -57,13 +57,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "OMSDK_Rakuten",
-            url: "https://storage.googleapis.com/rssp-dev-cdn/sdk/ios/prod/RUNAOMSDK/RUNAOMSDK_iOS_1.5.2.xcframework.zip",
-            checksum : "577e954e53c7ee31a89f413b836423543622ab5d721b32ee74864450409f6a6e"
+            url: "https://storage.googleapis.com/rssp-dev-cdn/sdk/ios/prod/RUNAOMSDK/RUNAOMSDK_iOS_1.6.12.xcframework.zip",
+            checksum : "1e0070011a50f37f71d82b8627e51db5c44e2f73ad7a641bf78c275ad703913a"
         ),
         .binaryTarget(
             name: "RUNAMediationAdapter",
-            url: "https://storage.googleapis.com/rssp-dev-cdn/sdk/ios/prod/RUNAMediationAdapter/RUNAMediationAdapter_iOS_2.0.0.xcframework.zip",
-			checksum : "013db5209d753797bdd61134c56e2dfffca2e9ac1b0d76d034cb81797859f01a"
+            url: "https://storage.googleapis.com/rssp-dev-cdn/sdk/ios/prod/RUNAMediationAdapter/RUNAMediationAdapter_iOS_2.1.0.xcframework.zip",
+			checksum : "a552f11a8f6c705d11366c289a6b84aaa41f3fab16fea4aa7c7117527c86ba31"
         ),
     ]
 )
