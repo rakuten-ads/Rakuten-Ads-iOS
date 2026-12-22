@@ -144,6 +144,8 @@ The event handler provides feedback on ad loading and user interaction:
 - `.failed(let error)`: Banner failed to load. Handle specific error cases as needed.
 - `.clicked(let url)`: User clicked the banner. URL is provided.
 
+> **Note (2.2.0):** After `.clicked`, the SDK checks the URL before it opens it. URLs such as `tel:`, `sms:`, `mailto:` and App Store links are not opened unless your app allows them. See [Click URL Policy](../ClickURLPolicy.md).
+
 Example:
 
 ```swift

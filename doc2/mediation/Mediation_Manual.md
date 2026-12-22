@@ -10,7 +10,20 @@ Ad mediation allows you to serve ads from multiple networks, optimizing fill rat
 
 ---
 
-## 2. Basic Integration with AdMob
+## 2. Requirements
+
+| RUNAMediationAdapter | Google Mobile Ads SDK |
+|---|---|
+| 2.1.0 and later | 13.x (built with 13.10) |
+| 2.0.x | 12.x |
+
+Use the Google Mobile Ads SDK major version that matches your RUNAMediationAdapter version. When you update `RUNAMediationAdapter` to 2.1.0, also update the Google Mobile Ads SDK in your app to 13.x.
+
+Ad clicks are subject to the [Click URL Policy](../ClickURLPolicy.md).
+
+---
+
+## 3. Basic Integration with AdMob
 
 ### Step 1: Import Required Modules
 
@@ -47,7 +60,7 @@ self.view.addSubview(gadBanner)
 
 ---
 
-## 3. Event Handling
+## 4. Event Handling
 
 Implement the `BannerViewDelegate` methods to handle ad events:
 
@@ -71,7 +84,7 @@ func bannerViewDidRecordImpression(_ bannerView: GoogleMobileAds.BannerView) {
 
 ---
 
-## 4. Best Practices
+## 5. Best Practices
 
 - Always use a valid AdMob ad unit ID for production.
 - Register mediation extras before loading the ad.
@@ -80,7 +93,7 @@ func bannerViewDidRecordImpression(_ bannerView: GoogleMobileAds.BannerView) {
 
 ---
 
-## 5. Example: Complete Integration
+## 6. Example: Complete Integration
 
 ```swift
 class MediationSampleViewController: UIViewController, BannerViewDelegate {
@@ -106,7 +119,7 @@ class MediationSampleViewController: UIViewController, BannerViewDelegate {
 
 ---
 
-## 6. Troubleshooting
+## 7. Troubleshooting
 
 - Ensure the ad unit ID and ad spot ID are correct and active.
 - Check for network connectivity if the ad fails to load.
@@ -114,7 +127,7 @@ class MediationSampleViewController: UIViewController, BannerViewDelegate {
 
 ---
 
-## 7. References
+## 8. References
 
 - [RUNA SDK API Documentation](https://rakuten-ads.github.io/runasdk.github.io/)
 - [GoogleMobileAds Documentation](https://developers.google.com/admob/ios/quick-start)
